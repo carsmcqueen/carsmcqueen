@@ -7,7 +7,7 @@ Dépôt personnel contenant des addons Kodi (PT/FR).
 | Addon | Version | Description |
 |---|---:|---|
 | `plugin.video.hublivept` | 1.7.0 | HubLive PT/FR - live TV, films, séries, EPG |
-| `plugin.video.ondemandst` | 1.4.3 | OnDemand.st - sports en direct et TV |
+| `plugin.video.ondemandst` | 1.4.4 | OnDemand.st - sports en direct et TV |
 
 ## Installation dans Kodi (recommandé - source navigable)
 
@@ -18,7 +18,7 @@ Dépôt personnel contenant des addons Kodi (PT/FR).
 
 ## Téléchargement direct (alternative)
 - [plugin.video.hublivept-1.7.0.zip](https://carsmcqueen.github.io/carsmcqueen/plugin.video.hublivept/plugin.video.hublivept-1.7.0.zip)
-- [plugin.video.ondemandst-1.4.3.zip](https://carsmcqueen.github.io/carsmcqueen/plugin.video.ondemandst/plugin.video.ondemandst-1.4.3.zip)
+- [plugin.video.ondemandst-1.4.4.zip](https://carsmcqueen.github.io/carsmcqueen/plugin.video.ondemandst/plugin.video.ondemandst-1.4.4.zip)
 
 ## Structure
 ```

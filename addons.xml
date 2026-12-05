@@ -30,7 +30,7 @@
     </assets>
   </extension>
 </addon>
-<addon id="plugin.video.ondemandst" name="OnDemand.st" version="1.4.3" provider-name="opencode">
+<addon id="plugin.video.ondemandst" name="OnDemand.st" version="1.4.4" provider-name="opencode">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
     <import addon="script.module.inputstreamhelper" optional="true"/>
