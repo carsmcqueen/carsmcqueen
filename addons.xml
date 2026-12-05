@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<addons>
+<addon id="plugin.video.hublivept" name="HubLive PT/FR" version="1.7.0" provider-name="1X e Geamanu">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.requests"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="startup"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="pt_PT">Addon HubLive para listas PT/FR</summary>
+    <summary lang="pt_BR">Addon HubLive para listas PT/FR</summary>
+    <summary lang="en_GB">HubLive addon for PT/FR lists</summary>
+    <description lang="pt_PT">Reproduz listas M3U premium com geração dinâmica de tokens, canais ao vivo de Portugal e França, filmes, séries, EPG, favoritos e pesquisa.</description>
+    <description lang="pt_BR">Reproduz listas M3U premium com geração dinâmica de tokens, canais ao vivo de Portugal e França, filmes, séries, EPG, favoritos e pesquisa.</description>
+    <description lang="en_GB">Plays premium M3U lists with dynamic token generation, live channels from Portugal and France, movies, series, EPG, favourites and search.</description>
+    <disclaimer lang="pt_PT"></disclaimer>
+    <disclaimer lang="en_GB"></disclaimer>
+    <platform>all</platform>
+    <license></license>
+    <forum></forum>
+    <website></website>
+    <email></email>
+    <source></source>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="plugin.video.ondemandst" name="OnDemand.st" version="1.4.3" provider-name="opencode">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.inputstreamhelper" optional="true"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <assets>
+      <icon>resources/icon.png</icon>
+    </assets>
+    <summary lang="en">Live sports and TV from ondemand.st</summary>
+    <description lang="en">Lists "Popular" matches and Live TV channels from ondemand.st and resolves them to HLS streams playable by Kodi.</description>
+    <summary lang="pt">Desportos em direto e canais TV do ondemand.st</summary>
+    <description lang="pt">Lista os jogos "Popular" e os canais TV do site, convertendo-os em fluxos HLS reproduziveis pelo Kodi.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://ondemand.st</source>
+  </extension>
+</addon>
+</addons>
