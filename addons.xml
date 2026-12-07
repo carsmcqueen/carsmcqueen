@@ -52,4 +52,33 @@
     <source>https://ondemand.st</source>
   </extension>
 </addon>
+<addon id="plugin.video.dz11"
+       name="DZ11"
+       version="1.0.21"
+       provider-name="Alcindo">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="addon.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="fr_FR">DZ11 - Streams sportifs</summary>
+    <summary lang="en_US">DZ11 - Sports Streams</summary>
+    <description lang="fr_FR">Addon Kodi pour diffuser les rencontres sportives populaires de dzeko11.pk (football, basketball, MMA, etc.) directement dans le lecteur Kodi. Recupere la categorie populaire et les differents liens de stream par rencontre.</description>
+    <description lang="en_US">Kodi addon to stream popular sports matches from dzeko11.pk (football, basketball, MMA, etc.) directly in the Kodi player. Fetches the popular category and the various stream links per match.</description>
+    <disclaimer lang="fr_FR">Ce addon n'heberge aucun flux video. Il recupere uniquement les liens publics disponibles sur dzeko11.pk. La disponibilite des liens depend du site source.</disclaimer>
+    <disclaimer lang="en_US">This addon does not host any video. It only retrieves public links available on dzeko11.pk. Link availability depends on the source site.</disclaimer>
+    <language>fr</language>
+    <platform>all</platform>
+    <license>GPL-2.0-only</license>
+    <website>https://dzeko11.pk/</website>
+    <source>https://dzeko11.pk/</source>
+    <news>v1.0.21 - Renommage en DZ11 + nouvelle icone.</news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.png</fanart>
+    </assets>
+  </extension>
+</addon>
 </addons>
